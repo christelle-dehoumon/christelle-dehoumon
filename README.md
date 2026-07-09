@@ -2,7 +2,7 @@
 
 # Christelle Dehoumon
 
-### Full-Stack Developer · Mobile Architect · Design-minded Builder
+### Computer_Science Student · Entrepreneur · Design-minded Builder
 
 **Ouagadougou, Burkina Faso**
 
@@ -17,7 +17,7 @@
 
 ```typescript
 const christelle: Developer = {
-  role: ["Full-Stack Developer", "Mobile Developer", "Entrepreneur"],
+  role: ["Front-End Developer", "Mobile Developer", "Entrepreneur"],
   school: "Burkina Institute of Technology (2nd year, CS)",
   currentlyBuilding: [
     "ScanMe — QR contact sharing + mobile money app (Flutter)",
@@ -65,10 +65,10 @@ const christelle: Developer = {
 |---|---|
 | HTML | ![HTML](https://img.shields.io/badge/-70%25-7D4D76?style=flat-square) |
 | CSS | ![CSS](https://img.shields.io/badge/-55%25-9F6496?style=flat-square) |
-| Python | ![Python](https://img.shields.io/badge/-45%25-9F6496?style=flat-square) |
-| JavaScript | ![JavaScript](https://img.shields.io/badge/-45%25-9F6496?style=flat-square) |
-| PHP | ![PHP](https://img.shields.io/badge/-40%25-C08FB5?style=flat-square) |
-| C | ![C](https://img.shields.io/badge/-35%25-C08FB5?style=flat-square) |
+| Python | ![Python](https://img.shields.io/badge/-40%25-9F6496?style=flat-square) |
+| JavaScript | ![JavaScript](https://img.shields.io/badge/-35%25-9F6496?style=flat-square) |
+| PHP | ![PHP](https://img.shields.io/badge/-25%25-C08FB5?style=flat-square) |
+| C | ![C](https://img.shields.io/badge/-10%25-C08FB5?style=flat-square) |
 
 ---
 
