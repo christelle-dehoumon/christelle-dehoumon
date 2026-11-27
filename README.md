@@ -4,7 +4,7 @@
 
 <a href="https://www.linkedin.com/in/christelle-dehoumon/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"/></a>&nbsp;
 <a href="https://bsky.app/profile/christelle-dhm.bsky.social"><img src="assets/btn-bluesky.svg" alt="Bluesky" height="40"/></a>
-
+<a href="mailto:dhmchristelle@gmail.com"><img src="assets/btn-gmail.svg" alt="Gmail" height="40"/></a>&nbsp;&nbsp;
 <img src="assets/section-about-me.svg" alt="About me" width="100%"/>
 
 <img src="assets/about.svg" alt="Me coding at my desk at night, next to an about-me.ts file: Front-End & Mobile developer and entrepreneur at Burkina Institute of Technology, building ScanMe and Fasohabitat, running N&C's Miam." width="100%"/>
