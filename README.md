@@ -14,7 +14,7 @@
 
 <img src="assets/section-tech-stack.svg" alt="Tech stack" width="100%"/>
 
-<img src="assets/stack.svg" alt="Tech stack: Flutter, Dart, React, Next.js, TypeScript, Node.js, Express, MongoDB, Firebase, PHP, C, Git, Figma" width="100%"/>
+<img src="assets/stack.svg" alt="Tech stack: Flutter, Dart, React, Next.js, Tailwind CSS, Figma, Node.js, Express, FastAPI, MongoDB, PostgreSQL, Firebase, TypeScript, JavaScript, Python, PHP, C, HTML, CSS, Docker, GitHub Actions, Git, Linux, Prometheus, Grafana" width="100%"/>
 
 <img src="assets/section-github-stats.svg" alt="GitHub stats" width="100%"/>
 

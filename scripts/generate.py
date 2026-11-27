@@ -69,12 +69,17 @@ CODE = [
     [("};", PU)],
 ]
 
+# Taken from the code in my repositories (ScanMe, Fasohabitat, habit-tracker-api,
+# viela...). Remove anything you don't want to show.
 STACK = [
     ("Mobile & Frontend", [("flutter", "Flutter"), ("dart", "Dart"), ("react", "React"),
-                           ("nextdotjs", "Next.js"), ("typescript", "TypeScript")]),
-    ("Backend & Data", [("nodedotjs", "Node.js"), ("express", "Express"),
-                        ("mongodb", "MongoDB"), ("firebase", "Firebase")]),
-    ("Languages & Tools", [("php", "PHP"), ("c", "C"), ("git", "Git"), ("figma", "Figma")]),
+                           ("nextdotjs", "Next.js"), ("tailwindcss", "Tailwind CSS"), ("figma", "Figma")]),
+    ("Backend & Data", [("nodedotjs", "Node.js"), ("express", "Express"), ("fastapi", "FastAPI"),
+                        ("mongodb", "MongoDB"), ("postgresql", "PostgreSQL"), ("firebase", "Firebase")]),
+    ("Languages", [("typescript", "TypeScript"), ("javascript", "JavaScript"), ("python", "Python"),
+                   ("php", "PHP"), ("c", "C"), ("html5", "HTML"), ("css3", "CSS")]),
+    ("DevOps & Tools", [("docker", "Docker"), ("githubactions", "GitHub Actions"), ("git", "Git"),
+                        ("linux", "Linux"), ("prometheus", "Prometheus"), ("grafana", "Grafana")]),
 ]
 
 SKILLS = [("HTML", 70), ("CSS", 55), ("Python", 40), ("JavaScript", 35), ("PHP", 25), ("C", 10)]
@@ -482,7 +487,9 @@ def social(slug, label, width):
 
 
 def stack():
-    w, pad, label_w, tw, th, gap = 1000, 28, 196, 140, 92, 12
+    w, pad, label_w, th, gap = 1000, 28, 160, 92, 10
+    most = max(len(items) for _, items in STACK)
+    tw = (w - 2 * pad - label_w - (most - 1) * gap) / most
     h = pad * 2 + len(STACK) * th + (len(STACK) - 1) * 14
     style = ("@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:none}}"
              ".tile{animation:pop .6s ease-out both}"
