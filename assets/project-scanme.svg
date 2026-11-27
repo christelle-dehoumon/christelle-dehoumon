@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="490" height="160" viewBox="0 0 490 160" role="img" aria-label="ScanMe: QR-based contact sharing with mobile money, my own product.">
+<title>ScanMe: QR-based contact sharing with mobile money, my own product.</title>
+<style>text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif} .mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><radialGradient id="glow" cx=".85" cy="0" r=".9"><stop offset="0" stop-color="#A855F7" stop-opacity=".16"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></radialGradient></defs><rect x="0.5" y="0.5" width="489" height="159" rx="16" fill="#110C18" stroke="#2B2038"/><rect x="0.5" y="0.5" width="489" height="159" rx="16" fill="url(#glow)"/>
+<rect x="24" y="24" width="4" height="26" rx="2" fill="#A855F7"/>
+<text x="38" y="44" font-size="19" font-weight="700" fill="#F4ECFA">ScanMe</text>
+<rect x="368.8" y="26" width="97.2" height="22" rx="11" fill="#221830" stroke="#2B2038"/>
+<text x="417.4" y="41" font-size="11.5" font-weight="600" text-anchor="middle" fill="#C084FC">In progress</text>
+<text x="24" y="78" font-size="14" fill="#A795B8">QR-based contact sharing with mobile money, my own product.</text>
+<rect x="24" y="112" width="65" height="24" rx="6" fill="#181122" stroke="#2B2038"/><text x="56.5" y="128" font-size="12" class="mono" text-anchor="middle" fill="#F4ECFA">Flutter</text>
+<rect x="97" y="112" width="72" height="24" rx="6" fill="#181122" stroke="#2B2038"/><text x="133.0" y="128" font-size="12" class="mono" text-anchor="middle" fill="#F4ECFA">Riverpod</text>
+<rect x="177" y="112" width="72" height="24" rx="6" fill="#181122" stroke="#2B2038"/><text x="213.0" y="128" font-size="12" class="mono" text-anchor="middle" fill="#F4ECFA">Firebase</text>
+</svg>
