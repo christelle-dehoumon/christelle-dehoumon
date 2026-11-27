@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="300" viewBox="0 0 490 300" role="img" aria-label="Most used languages: Dart 27%, Python 27%, JavaScript 20%, TypeScript 10%, HTML 10%, CSS 5%">
+<title>Most used languages: Dart 27%, Python 27%, JavaScript 20%, TypeScript 10%, HTML 10%, CSS 5%</title>
+<style>text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="489" height="299" rx="14" fill="#161B22" stroke="#30363D"/>
+<text x="28" y="42" font-size="18" font-weight="700" fill="#F0E6EE">Most used languages</text><text x="28" y="62" font-size="12.5" fill="#A897A4">Measured from my repositories</text>
+<clipPath id="lb"><rect x="28" y="88" width="434" height="12" rx="6"/></clipPath>
+<g clip-path="url(#lb)">
+<rect x="28.0" y="88" width="119.0" height="12" fill="#D7A6CC"/>
+<rect x="146.5" y="88" width="117.6" height="12" fill="#B57AAA"/>
+<rect x="263.6" y="88" width="89.3" height="12" fill="#9F6496"/>
+<rect x="352.4" y="88" width="44.5" height="12" fill="#E9CDE2"/>
+<rect x="396.5" y="88" width="43.9" height="12" fill="#7D4D76"/>
+<rect x="439.9" y="88" width="22.6" height="12" fill="#5E3A59"/>
+</g>
+<circle cx="34" cy="135" r="6" fill="#D7A6CC"/><text x="48" y="140" font-size="14" font-weight="600" fill="#F0E6EE">Dart</text><text x="224" y="140" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end" fill="#A897A4">27.3%</text>
+<circle cx="252" cy="135" r="6" fill="#B57AAA"/><text x="266" y="140" font-size="14" font-weight="600" fill="#F0E6EE">Python</text><text x="442" y="140" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end" fill="#A897A4">27.0%</text>
+<circle cx="34" cy="181" r="6" fill="#9F6496"/><text x="48" y="186" font-size="14" font-weight="600" fill="#F0E6EE">JavaScript</text><text x="224" y="186" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end" fill="#A897A4">20.5%</text>
+<circle cx="252" cy="181" r="6" fill="#E9CDE2"/><text x="266" y="186" font-size="14" font-weight="600" fill="#F0E6EE">TypeScript</text><text x="442" y="186" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end" fill="#A897A4">10.1%</text>
+<circle cx="34" cy="227" r="6" fill="#7D4D76"/><text x="48" y="232" font-size="14" font-weight="600" fill="#F0E6EE">HTML</text><text x="224" y="232" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end" fill="#A897A4">10.0%</text>
+<circle cx="252" cy="227" r="6" fill="#5E3A59"/><text x="266" y="232" font-size="14" font-weight="600" fill="#F0E6EE">CSS</text><text x="442" y="232" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end" fill="#A897A4">5.1%</text>
+</svg>

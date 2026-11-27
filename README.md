@@ -1,19 +1,13 @@
 <div align="center">
 
-# Christelle Dehoumon
+<img src="assets/header.svg" alt="Christelle Dehoumon — Computer Science Student · Entrepreneur · Design-minded Builder" width="100%"/>
 
-### Computer_Science Student · Entrepreneur · Design-minded Builder
-
-**Ouagadougou, Burkina Faso**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7D4D76?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christelle-dehoumon/)
-[![Bluesky](https://img.shields.io/badge/Bluesky-9F6496?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/christelle-dhm.bsky.social)
+<a href="https://www.linkedin.com/in/christelle-dehoumon/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"/></a>&nbsp;
+<a href="https://bsky.app/profile/christelle-dhm.bsky.social"><img src="assets/btn-bluesky.svg" alt="Bluesky" height="40"/></a>
 
 </div>
 
----
-
-## About Me
+## About me
 
 ```typescript
 const christelle: Developer = {
@@ -29,76 +23,60 @@ const christelle: Developer = {
 };
 ```
 
-## Tech Stack
+## Tech stack
 
-**Mobile & Frontend**
-
-
-![Flutter](https://img.shields.io/badge/Flutter-7D4D76?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-9F6496?style=for-the-badge&logo=dart&logoColor=white)
-![React](https://img.shields.io/badge/React-7D4D76?style=for-the-badge&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-9F6496?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-7D4D76?style=for-the-badge&logo=typescript&logoColor=white)
-
-**Backend & Data**
-
-![Node.js](https://img.shields.io/badge/Node.js-9F6496?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-7D4D76?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-9F6496?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-7D4D76?style=for-the-badge&logo=firebase&logoColor=white)
-
-**Languages & Tools**
-
-![PHP](https://img.shields.io/badge/PHP-9F6496?style=for-the-badge&logo=php&logoColor=white)
-![C](https://img.shields.io/badge/C-7D4D76?style=for-the-badge&logo=c&logoColor=white)
-![Git](https://img.shields.io/badge/Git-9F6496?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-7D4D76?style=for-the-badge&logo=figma&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"/>
+  <img src="assets/stack-light.svg" alt="Tech stack: Flutter, Dart, React, Next.js, TypeScript, Node.js, Express, MongoDB, Firebase, PHP, C, Git, Figma" width="100%"/>
+</picture>
 
 **What I bring**
 - An eye for design and color harmony — clean, intentional interfaces
 - Effective AI prompting — I know how to talk to AI tools to get real results
 - Git & GitHub workflows
 
-## Language Proficiency
+## Languages
 
-| Language | Proficiency |
-|---|---|
-| HTML | ![HTML](https://img.shields.io/badge/-70%25-7D4D76?style=flat-square) |
-| CSS | ![CSS](https://img.shields.io/badge/-55%25-9F6496?style=flat-square) |
-| Python | ![Python](https://img.shields.io/badge/-40%25-9F6496?style=flat-square) |
-| JavaScript | ![JavaScript](https://img.shields.io/badge/-35%25-9F6496?style=flat-square) |
-| PHP | ![PHP](https://img.shields.io/badge/-25%25-C08FB5?style=flat-square) |
-| C | ![C](https://img.shields.io/badge/-10%25-C08FB5?style=flat-square) |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"/>
+  <img src="assets/skills-light.svg" alt="Language proficiency, self-assessed: HTML 70%, CSS 55%, Python 40%, JavaScript 35%, PHP 25%, C 10%" width="49%"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"/>
+  <img src="assets/languages-light.svg" alt="Most used languages across my repositories" width="49%"/>
+</picture>
 
----
+## GitHub activity
 
-## GitHub Stats
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"/>
+  <img src="assets/activity-light.svg" alt="GitHub activity: repositories, commits, pull requests, stars, followers and contribution calendar" width="100%"/>
+</picture>
 
-<div align="center">
+## Featured projects
 
-![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fchristelle-dehoumon&label=Repositories&query=%24.public_repos&color=9F6496&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/christelle-dehoumon?label=Followers&color=7D4D76&style=for-the-badge)
-![Last Commit](https://img.shields.io/github/last-commit/christelle-dehoumon/christelle-dehoumon?label=Last%20Update&color=9F6496&style=for-the-badge)
+<a href="https://github.com/christelle-dehoumon/ScanMe"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-scanme-dark.svg"/>
+  <img src="assets/project-scanme-light.svg" alt="ScanMe — QR-based contact sharing with mobile money. Flutter, Riverpod, Firebase." width="49%"/>
+</picture></a>
+<a href="https://real-estate-platform-nu-three.vercel.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-fasohabitat-dark.svg"/>
+  <img src="assets/project-fasohabitat-light.svg" alt="Fasohabitat — full real estate platform. Node.js, Next.js, Flutter." width="49%"/>
+</picture></a>
+<a href="https://github.com/christelle-dehoumon/Christelle-piano"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-piano-dark.svg"/>
+  <img src="assets/project-piano-light.svg" alt="Piano — a small side project to unwind. JavaScript, HTML, CSS." width="49%"/>
+</picture></a>
+<a href="https://github.com/christelle-dehoumon/python-quizz"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-quiz-dark.svg"/>
+  <img src="assets/project-quiz-light.svg" alt="Quiz Game — Python quiz with topic and difficulty selection." width="49%"/>
+</picture></a>
 
-</div>
-
-## Featured Projects
-
-**[ScanMe](https://github.com/christelle-dehoumon/scanme)** *(coming soon)*
-My own project — QR-based contact sharing. Flutter, Riverpod, Firebase.
-
-**[Fasohabitat](https://github.com/christelle-dehoumon/Real-Estate-Platform)**
-Full real estate platform with search, favorites, messaging and moderation — Node.js, Next.js, Flutter. [Live demo](https://real-estate-platform-nu-three.vercel.app)
-
-**[Piano](https://github.com/christelle-dehoumon/christelle-piano)**
-A small project I built just to unwind and play around with code outside of work.
-
-**[Quiz Game](https://github.com/christelle-dehoumon/python-quizz)**
-Python quiz game with topic and difficulty selection.
+<sub>Fasohabitat source code: [Real-Estate-Platform](https://github.com/christelle-dehoumon/Real-Estate-Platform)</sub>
 
 ## Currently
 
-- Building ScanMe, my own product
+- Building **ScanMe**, my own product
 - Vice President of the **BIT Entrepreneurship Club**
 - Running **N&C's Miam**, an online crêpe business
 - Sharpening public speaking and pitching skills
@@ -107,7 +85,7 @@ Python quiz game with topic and difficulty selection.
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=christelle-dehoumon&style=flat&color=9F6496" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=christelle-dehoumon&style=flat&color=9F6496" alt="Profile views"/>
 
 *"Crafted with purpose, built to empower."*
 

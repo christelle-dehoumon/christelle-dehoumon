@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="160" viewBox="0 0 490 160" role="img" aria-label="Piano: A small piano I built to unwind and play around with code.">
+<title>Piano: A small piano I built to unwind and play around with code.</title>
+<style>text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="489" height="159" rx="14" fill="#FFFFFF" stroke="#EADCE6"/>
+<rect x="24" y="24" width="4" height="26" rx="2" fill="#7D4D76"/>
+<text x="38" y="44" font-size="19" font-weight="700" fill="#2B1E29">Piano</text>
+<rect x="361.6" y="26" width="104.4" height="22" rx="11" fill="#F4EAF1"/>
+<text x="413.8" y="41" font-size="11.5" font-weight="600" text-anchor="middle" fill="#7D4D76">Side project</text>
+<text x="24" y="78" font-size="14" fill="#6E5A69">A small piano I built to unwind and play around with code.</text>
+<rect x="24" y="112" width="86" height="24" rx="6" fill="#FBF6FA" stroke="#EADCE6"/><text x="67.0" y="128" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" fill="#2B1E29">JavaScript</text>
+<rect x="118" y="112" width="44" height="24" rx="6" fill="#FBF6FA" stroke="#EADCE6"/><text x="140.0" y="128" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" fill="#2B1E29">HTML</text>
+<rect x="170" y="112" width="37" height="24" rx="6" fill="#FBF6FA" stroke="#EADCE6"/><text x="188.5" y="128" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" fill="#2B1E29">CSS</text>
+</svg>
