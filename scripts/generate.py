@@ -820,6 +820,7 @@ def main():
     about()
     social("linkedin", "LinkedIn", 132)
     social("bluesky", "Bluesky", 124)
+    social("gmail", "Gmail", 112)
     stack()
     skills()
     stats_card(stats)
