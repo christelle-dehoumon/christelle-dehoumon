@@ -20,9 +20,9 @@
   <g class="plant">
     <line x1="70" y1="0" x2="70" y2="58" stroke="#A795B8" stroke-width="2"/>
     <path d="M52 58 h36 l-5 20 h-26 z" fill="#6D28D9"/>
-    <path d="M60 64 q-22 6 -26 34" stroke="#7C9A5C" stroke-width="5" fill="none" stroke-linecap="round"/>
-    <path d="M80 64 q24 8 24 38" stroke="#8FB06B" stroke-width="5" fill="none" stroke-linecap="round"/>
-    <path d="M70 62 q-4 22 -2 44" stroke="#6E8C52" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M60 64 q-22 6 -26 34" stroke="#C084FC" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M80 64 q24 8 24 38" stroke="#A855F7" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M70 62 q-4 22 -2 44" stroke="#7E5BA8" stroke-width="5" fill="none" stroke-linecap="round"/>
   </g>
   <!-- floor -->
   <line x1="20" y1="342" x2="420" y2="342" stroke="#2B2038" stroke-width="3" stroke-linecap="round"/>
@@ -62,7 +62,7 @@
   <ellipse cx="248" cy="335" rx="17" ry="7" fill="#C084FC"/>
   <!-- far arm (behind body) -->
   <g class="hand2">
-    <path d="M168 200 L200 226 L250 223" stroke="#C9684F" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M168 200 L200 226 L250 223" stroke="#6D28D9" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
     <circle cx="252" cy="223" r="5.5" fill="#74472D"/>
   </g>
   <!-- braids behind -->
@@ -72,8 +72,8 @@
     <path d="M134 152 q-14 26 -12 52"/>
   </g>
   <!-- torso -->
-  <path d="M122 262 Q114 204 142 190 L170 190 Q186 200 180 262 Z" fill="#F2876A"/>
-  <path d="M150 190 l8 12 l8 -12" fill="none" stroke="#C9684F" stroke-width="2"/>
+  <path d="M122 262 Q114 204 142 190 L170 190 Q186 200 180 262 Z" fill="#9D5CE6"/>
+  <path d="M150 190 l8 12 l8 -12" fill="none" stroke="#6D28D9" stroke-width="2"/>
   <!-- head -->
   <g class="head">
     <rect x="149" y="176" width="13" height="16" fill="#74472D"/>
@@ -86,7 +86,7 @@
   </g>
   <!-- near arm -->
   <g class="hand1">
-    <path d="M160 200 L194 230 L244 228" stroke="#F2876A" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M160 200 L194 230 L244 228" stroke="#9D5CE6" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M206 229 L244 228" stroke="#8B5A3C" stroke-width="10" fill="none" stroke-linecap="round"/>
     <circle cx="246" cy="228" r="6" fill="#8B5A3C"/>
   </g>

@@ -270,7 +270,7 @@ def hero():
   <circle cx="348" cy="239" r="4" fill="{LILAC}"/>
   <text x="362" y="244" font-size="14.5" fill="{TEXT}">Ouagadougou, Burkina Faso</text>
   <rect x="570" y="222" width="196" height="34" rx="17" fill="{TILE}" stroke="{BORDER}"/>
-  <circle cx="590" cy="239" r="4" fill="#86EFAC"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
+  <circle cx="590" cy="239" r="4" fill="{PINK}"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
   <text x="604" y="244" font-size="14.5" fill="{TEXT}">Open to internships</text>
 </g>"""
     write("hero.svg", svg_doc(w, h, body, f"{NAME}: " + ", ".join(TYPING), style))
@@ -279,7 +279,7 @@ def hero():
 # ── About: original animated desk scene + code typing itself ───────────────
 def about():
     w, h = 1000, 380
-    skin, skin_d, hair, shirt, shirt_d, pants = "#8B5A3C", "#74472D", "#E2672B", "#F2876A", "#C9684F", "#2A1D40"
+    skin, skin_d, hair, shirt, shirt_d, pants = "#8B5A3C", "#74472D", "#E2672B", "#9D5CE6", "#6D28D9", "#2A1D40"
     wood = "#3A2950"
 
     style = (
@@ -309,9 +309,9 @@ def about():
   <g class="plant">
     <line x1="70" y1="0" x2="70" y2="58" stroke="{MUTED}" stroke-width="2"/>
     <path d="M52 58 h36 l-5 20 h-26 z" fill="{DEEP}"/>
-    <path d="M60 64 q-22 6 -26 34" stroke="#7C9A5C" stroke-width="5" fill="none" stroke-linecap="round"/>
-    <path d="M80 64 q24 8 24 38" stroke="#8FB06B" stroke-width="5" fill="none" stroke-linecap="round"/>
-    <path d="M70 62 q-4 22 -2 44" stroke="#6E8C52" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M60 64 q-22 6 -26 34" stroke="{LILAC}" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M80 64 q24 8 24 38" stroke="{VIOLET}" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M70 62 q-4 22 -2 44" stroke="#7E5BA8" stroke-width="5" fill="none" stroke-linecap="round"/>
   </g>
   <!-- floor -->
   <line x1="20" y1="342" x2="420" y2="342" stroke="{BORDER}" stroke-width="3" stroke-linecap="round"/>
@@ -410,6 +410,67 @@ def about():
     alt = "Illustration of me coding at my desk at night, next to an about-me.ts file: " \
           "Front-End & Mobile developer and entrepreneur at Burkina Institute of Technology, building ScanMe and Fasohabitat."
     write("about.svg", svg_doc(w, h, body, alt, style))
+
+
+BRING = [
+    "An eye for design and color harmony: clean, intentional interfaces",
+    "Effective AI prompting: I know how to get real results from AI tools",
+    "Git & GitHub workflows",
+]
+CURRENTLY = [
+    "Building ScanMe, my own product",
+    "Vice President of the BIT Entrepreneurship Club",
+    "Running N&C's Miam, an online crêpe business",
+    "Sharpening public speaking and pitching skills",
+]
+SECTIONS = ["About me", "Tech stack", "GitHub stats", "Languages", "Featured projects"]
+QUOTE = "Crafted with purpose, built to empower."
+
+
+def slug(text):
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def section(text):
+    """A section heading, so even titles stay violet on black."""
+    w, h = 1000, 64
+    style = (FADE_CSS + "@keyframes line{from{transform:scaleX(0)}to{transform:scaleX(1)}}"
+             ".ln{transform-box:fill-box;transform-origin:left;animation:line 1.2s .2s cubic-bezier(.2,.7,.2,1) both}"
+             "@keyframes pulse{0%,100%{opacity:.5}50%{opacity:1}}.pl{animation:pulse 2.4s ease-in-out infinite}")
+    body = (f'<defs><linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="{VIOLET}"/>'
+            f'<stop offset=".4" stop-color="{DEEP}" stop-opacity=".6"/><stop offset="1" stop-color="{DEEP}" stop-opacity="0"/></linearGradient></defs>'
+            f'<rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="14" fill="{CARD}" stroke="{BORDER}"/>'
+            f'<rect class="pl" x="20" y="18" width="5" height="28" rx="2.5" fill="{PINK}"/>'
+            f'<g {fade_in(0)}><text x="40" y="41" font-size="23" font-weight="800" fill="{TEXT}" letter-spacing="-0.3">{esc(text)}</text></g>'
+            f'<rect class="ln" x="40" y="51" width="{w - 70}" height="2" rx="1" fill="url(#hl)"/>')
+    write(f"section-{slug(text)}.svg", svg_doc(w, h, body, text, style))
+
+
+def list_card(name, heading, items):
+    w, h, pad = 490, 240, 28
+    style = FADE_CSS
+    parts = [card(w, h), title(pad, pad + 14, heading)]
+    y = 86
+    for i, item in enumerate(items):
+        lines = textwrap.wrap(item, 56)
+        parts.append(f'<g {fade_in(0.2 + i * 0.18)}><circle cx="{pad + 5}" cy="{y - 5}" r="4" fill="{SERIES[i % 3]}"/>')
+        for j, line in enumerate(lines):
+            parts.append(f'<text x="{pad + 20}" y="{y + j * 20}" font-size="14.5" fill="{TEXT}">{esc(line)}</text>')
+        parts.append("</g>")
+        y += 20 * len(lines) + 22
+    write(f"{name}.svg", svg_doc(w, h, "\n".join(parts), f"{heading}: " + "; ".join(items), style))
+
+
+def footer():
+    w, h = 1000, 120
+    style = (FADE_CSS + "@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}.tw{animation:tw 2.6s ease-in-out infinite}")
+    stars = "".join(f'<circle class="tw" style="animation-delay:{d}s" cx="{x}" cy="{y}" r="{r}" fill="#fff"/>'
+                    for x, y, r, d in [(80, 30, 1.4, 0), (190, 88, 1, 1.1), (820, 26, 1.5, .5), (930, 84, 1.1, 1.7), (520, 104, 1, 2.2)])
+    body = (card(w, h) + stars +
+            f'<g {fade_in(0.1)}><text x="{w / 2}" y="58" font-size="40" text-anchor="middle" fill="{VIOLET}" opacity=".6">&#8220;</text>'
+            f'<text x="{w / 2}" y="76" font-size="21" font-style="italic" font-weight="600" text-anchor="middle" fill="{TEXT}">{esc(QUOTE)}</text>'
+            f'<text x="{w / 2}" y="100" font-size="13" text-anchor="middle" fill="{MUTED}">— Christelle</text></g>')
+    write("footer.svg", svg_doc(w, h, body, QUOTE, style))
 
 
 def social(slug, label, width):
@@ -760,6 +821,11 @@ def main():
     graph_card(stats)
     for p in PROJECTS:
         project_card(*p)
+    for name in SECTIONS:
+        section(name)
+    list_card("bring", "What I bring", BRING)
+    list_card("currently", "Currently", CURRENTLY)
+    footer()
 
 
 if __name__ == "__main__":
